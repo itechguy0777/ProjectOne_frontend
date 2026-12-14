@@ -11,7 +11,7 @@ const AllProducts = () => {
   useEffect(() => {
     const fetchProducts = async () => {
       try {
-        const response = await axios.get('https://final-project-4-kjpv.onrender.com/api/products');
+        const response = await axios.get('/api/products');
         setProducts(Array.isArray(response.data) ? response.data : []);
       } catch (error) {
         console.error("Error fetching products:", error);

@@ -21,8 +21,8 @@ const ProductPage = () => {
       try {
         setLoading(true);
         const [productRes, productsRes] = await Promise.all([
-          axios.get(`https://final-project-4-kjpv.onrender.com/api/products/${id}`),
-          axios.get('https://final-project-4-kjpv.onrender.com/api/products')
+          axios.get(`/api/products/${id}`),
+          axios.get('/api/products')
         ]);
         
         setProduct(productRes.data);

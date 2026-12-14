@@ -12,7 +12,7 @@ const TrendingProducts = () => {
   useEffect(() => {
     const fetchTrendingProducts = async () => {
       try {
-        const response = await axios.get('https://final-project-4-kjpv.onrender.com/api/products');
+        const response = await axios.get('/api/products');
         setProducts(response.data);
       } catch (error) {
         console.error("Error fetching products:", error);
